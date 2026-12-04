@@ -1,20 +1,20 @@
 module github.com/dal-go/dalgo2mssql
 
-go 1.26.0
+go 1.27.0
 
 toolchain go1.27.4
 
 require (
 	github.com/DATA-DOG/go-sqlmock v1.5.2
-	github.com/dal-go/dalgo v0.104.1
-	github.com/dal-go/dalgo2sql v0.32.8
-	github.com/dal-go/record v0.1.5
+	github.com/dal-go/dalgo v0.105.0
+	github.com/dal-go/dalgo2sql v0.32.10
+	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	github.com/microsoft/go-mssqldb v1.12.0
 )
 
 require (
-	github.com/RoaringBitmap/roaring/v2 v2.30.0 // indirect
-	github.com/bits-and-blooms/bitset v1.24.6 // indirect
+	github.com/RoaringBitmap/roaring/v2 v2.32.1 // indirect
+	github.com/bits-and-blooms/bitset v1.29.0 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/georgysavva/scany/v2 v2.1.4 // indirect
 	github.com/golang-sql/civil v0.0.0-20220223132316-b832511892a9 // indirect
@@ -33,5 +33,5 @@ require (
 	modernc.org/libc v1.80.1 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.12.1 // indirect
-	modernc.org/sqlite v1.63.0 // indirect
+	modernc.org/sqlite v1.64.0 // indirect
 )
