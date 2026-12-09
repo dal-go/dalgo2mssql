@@ -6,7 +6,7 @@ toolchain go1.27.4
 
 require (
 	github.com/DATA-DOG/go-sqlmock v1.5.2
-	github.com/dal-go/dalgo v0.105.0
+	github.com/dal-go/dalgo v0.105.1
 	github.com/dal-go/dalgo2sql v0.32.11
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	github.com/microsoft/go-mssqldb v1.12.0
